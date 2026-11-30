@@ -3,11 +3,11 @@
     "advisory-db": {
       "flake": false,
       "locked": {
-        "lastModified": 1795990078,
-        "narHash": "sha256-cBOIlPAGi5rIpS8geUptLdvOmqPGW3ckhLqrsEeIahg=",
+        "lastModified": 1796042694,
+        "narHash": "sha256-O+XIi0tKfdDppwT1c7Gss7s2O3W6BbCjpH6ynRNUWx4=",
         "owner": "rustsec",
         "repo": "advisory-db",
-        "rev": "05e4504a7e156a2c313ce29dd5b4c15cd76ce1dc",
+        "rev": "f831191b8556546a32aa687759218a4e2f113c18",
         "type": "github"
       },
       "original": {
