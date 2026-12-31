@@ -386,7 +386,7 @@ async fn fallible_callback(
 
     let kid: String = jwt_hdr.kid.context("Access token is missing kid field")?;
 
-    let keys_get = http_client
+    let keys_get = util::raw_http_client()?
         .get(state.metadata.jwks_uri().url().as_ref())
         .send()
         .await

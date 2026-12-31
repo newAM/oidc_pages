@@ -1,7 +1,11 @@
 use anyhow::Context;
-use openidconnect::reqwest;
+use oauth2_reqwest::ReqwestClient;
 
-pub fn http_client() -> anyhow::Result<reqwest::Client> {
+pub fn http_client() -> anyhow::Result<ReqwestClient> {
+    Ok(ReqwestClient::from(raw_http_client()?))
+}
+
+pub fn raw_http_client() -> anyhow::Result<reqwest::Client> {
     reqwest::ClientBuilder::new()
         // following redirects opens the client up to SSRF vulnerabilities
         .redirect(reqwest::redirect::Policy::none())
